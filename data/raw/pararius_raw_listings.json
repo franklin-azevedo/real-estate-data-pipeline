@@ -1,0 +1,962 @@
+[
+    {
+        "title": "Flat Henri Polaklaan",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/010b6de5/henri-polaklaan",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "87 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f64308fe/haarlemmerweg",
+        "location": null,
+        "raw_price": "€2,560 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "64 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Sloterkade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/ee0ed91f/sloterkade",
+        "location": null,
+        "raw_price": "€2,985 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "86 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Studio Kloveniersburgwal",
+        "url": "https://www.pararius.com/studio-for-rent/amsterdam/a1f8d537/kloveniersburgwal",
+        "location": null,
+        "raw_price": "€1,334 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "24 m²",
+        "raw_rooms": "1 room",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Termini 273",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/e444d62d/termini",
+        "location": null,
+        "raw_price": "€2,000 pcm",
+        "interior": null,
+        "raw_surface": "62 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Jan de Louterstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/00ca8287/jan-de-louterstraat",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "111 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Welnastraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/c0767f4a/welnastraat",
+        "location": null,
+        "raw_price": "€3,450 pcm",
+        "interior": "Furnished",
+        "raw_surface": "119 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Iwan Kantemanplein",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/d7e01083/iwan-kantemanplein",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "188 m²",
+        "raw_rooms": "5 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg 1164 N",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/ec04a525/haarlemmerweg",
+        "location": null,
+        "raw_price": "€1,844 pcm",
+        "interior": "Shell",
+        "raw_surface": "61 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg 1154 R",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/59ea2050/haarlemmerweg",
+        "location": null,
+        "raw_price": "€1,831 pcm",
+        "interior": "Shell",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg 982",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/395bc1e6/haarlemmerweg",
+        "location": null,
+        "raw_price": "€1,901 pcm",
+        "interior": "Shell",
+        "raw_surface": "59 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Nassaukade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e4096892/nassaukade",
+        "location": null,
+        "raw_price": "€2,800 pcm",
+        "interior": "Furnished",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg 1164 B",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/02ea3461/haarlemmerweg",
+        "location": null,
+        "raw_price": "€1,810 pcm",
+        "interior": "Shell",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Hoofdweg 65 H",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e48fceef/hoofdweg",
+        "location": null,
+        "raw_price": "€3,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "117 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Delflandplein 138",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/2c1aa359/delflandplein",
+        "location": null,
+        "raw_price": "€2,400 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "78 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Ariana Nozemanstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/7f5e1fff/ariana-nozemanstraat",
+        "location": null,
+        "raw_price": "€2,400 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "78 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Zandvoortstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/72f05a35/zandvoortstraat",
+        "location": null,
+        "raw_price": "€2,000 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "87 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Lutonhof",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/9939ac48/lutonhof",
+        "location": null,
+        "raw_price": "€1,795 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "50 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Buitenveldertselaan",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/63eb07ff/buitenveldertselaan",
+        "location": null,
+        "raw_price": "€3,350 pcm",
+        "interior": null,
+        "raw_surface": "108 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Le Mairekade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/ce3de444/le-mairekade",
+        "location": null,
+        "raw_price": "€2,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Koningin Wilhelminaplein 228",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/3f038903/koningin-wilhelminaplein",
+        "location": null,
+        "raw_price": "€2,200 pcm",
+        "interior": null,
+        "raw_surface": "99 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Nieuwe Achtergracht",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/79e23faa/nieuwe-achtergracht",
+        "location": null,
+        "raw_price": "€3,875 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "112 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Leeuwendalersweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/8dd8fcd5/leeuwendalersweg",
+        "location": null,
+        "raw_price": "€2,825 pcmTransparentMore information",
+        "interior": "Upholstered",
+        "raw_surface": "80 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Saxenburgerstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/2e71c16d/saxenburgerstraat",
+        "location": null,
+        "raw_price": "€3,950 pcm",
+        "interior": "Furnished",
+        "raw_surface": "100 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Keizersgracht",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/d215cff0/keizersgracht",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "75 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat IJdoornlaan",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/92e0249b/ijdoornlaan",
+        "location": null,
+        "raw_price": "€2,500 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "75 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Vondelstraat 60 2",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f1519aad/vondelstraat",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Hoofdweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/68d20ec1/hoofdweg",
+        "location": null,
+        "raw_price": "€2,750 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Geschutswerf",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/fb4eb63f/geschutswerf",
+        "location": null,
+        "raw_price": "€3,950 pcm",
+        "interior": "Furnished",
+        "raw_surface": "152 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Eerste Constantijn Huygensstraat 88 1",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/daf9ec57/eerste-constantijn-huygensstraat",
+        "location": null,
+        "raw_price": "€2,650 pcm",
+        "interior": "Furnished",
+        "raw_surface": "75 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Winthontstraat 52",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/acc43113/winthontstraat",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "84 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Gerard Doustraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/26403bb5/gerard-doustraat",
+        "location": null,
+        "raw_price": "€2,550 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "55 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Henri Polaklaan",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/010b6de5/henri-polaklaan",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "87 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f64308fe/haarlemmerweg",
+        "location": null,
+        "raw_price": "€2,560 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "64 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Postjeskade 69 B",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/9067a862/postjeskade",
+        "location": null,
+        "raw_price": "€3,000 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "70 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Rustenburgerstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f99e5c70/rustenburgerstraat",
+        "location": null,
+        "raw_price": "€3,000 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "65 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Scheldestraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/6f45381d/scheldestraat",
+        "location": null,
+        "raw_price": "€2,400 pcm",
+        "interior": "Furnished",
+        "raw_surface": "100 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Reinier Claeszenstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f7fda1c6/reinier-claeszenstraat",
+        "location": null,
+        "raw_price": "€2,425 pcm",
+        "interior": "Furnished",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Krooswijkhof",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/68bed3ac/krooswijkhof",
+        "location": null,
+        "raw_price": "€4,950 pcm",
+        "interior": "Furnished",
+        "raw_surface": "129 m²",
+        "raw_rooms": "6 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Bernard Shawsingel",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/504d6cb0/bernard-shawsingel",
+        "location": null,
+        "raw_price": "€2,250 pcm",
+        "interior": "Furnished",
+        "raw_surface": "73 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Cornelis Krusemanstraat 4",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/200c2a7a/cornelis-krusemanstraat",
+        "location": null,
+        "raw_price": "€10,000 pcm",
+        "interior": null,
+        "raw_surface": "238 m²",
+        "raw_rooms": "7 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Raphaëlstraat 2 H",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/079422c6/raphaelstraat",
+        "location": null,
+        "raw_price": "€3,600 pcm",
+        "interior": null,
+        "raw_surface": "147 m²",
+        "raw_rooms": "1 room",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Middenweg 27 1",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/7cd219b3/middenweg",
+        "location": null,
+        "raw_price": "€2,495 pcm",
+        "interior": null,
+        "raw_surface": "75 m²",
+        "raw_rooms": "1 room",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Palamedesstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/df61817d/palamedesstraat",
+        "location": null,
+        "raw_price": "€3,200 pcm",
+        "interior": "Furnished",
+        "raw_surface": "63 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Langswater 710",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/efae6068/langswater",
+        "location": null,
+        "raw_price": "€2,999 pcm",
+        "interior": null,
+        "raw_surface": "70 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat President Kennedyplantsoen",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/241b2295/president-kennedyplantsoen",
+        "location": null,
+        "raw_price": "€2,890 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "79 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Bernard Zweerskade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/2c330559/bernard-zweerskade",
+        "location": null,
+        "raw_price": "€3,750 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "124 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Beemsterstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e29ea6e0/beemsterstraat",
+        "location": null,
+        "raw_price": "€1,600 pcm",
+        "interior": "Furnished",
+        "raw_surface": "75 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Langswater 765",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/3e511842/langswater",
+        "location": null,
+        "raw_price": "€2,695 pcm",
+        "interior": "Furnished",
+        "raw_surface": "71 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Kromme Waal",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/49212028/kromme-waal",
+        "location": null,
+        "raw_price": "€3,495 pcm",
+        "interior": "Furnished",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat IJsselmeerstraat 58 B",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/d058a095/ijsselmeerstraat",
+        "location": null,
+        "raw_price": "€2,600 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "118 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f055bd9c/haarlemmerweg",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Furnished",
+        "raw_surface": "67 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Knokkestraat",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/f8ead578/knokkestraat",
+        "location": null,
+        "raw_price": "€4,999 pcm",
+        "interior": null,
+        "raw_surface": "150 m²",
+        "raw_rooms": "5 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Parnassusweg 105",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/554866b4/parnassusweg",
+        "location": null,
+        "raw_price": "€2,900 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "80 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Lange Niezel 20 3",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e6eefb6a/lange-niezel",
+        "location": null,
+        "raw_price": "€2,100 pcmTransparentMore information",
+        "interior": "Upholstered",
+        "raw_surface": "38 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Hellenburg 25",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/7140758e/hellenburg",
+        "location": null,
+        "raw_price": "€2,650 pcm",
+        "interior": "Furnished",
+        "raw_surface": "82 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Govert Flinckstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/77101cd0/govert-flinckstraat",
+        "location": null,
+        "raw_price": "€2,450 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "48 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Beursstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/725005c3/beursstraat",
+        "location": null,
+        "raw_price": "€2,975 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "70 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Derde Schinkelstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/52aa9603/derde-schinkelstraat",
+        "location": null,
+        "raw_price": "€3,150 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "85 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Hobbemakade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e0cac187/hobbemakade",
+        "location": null,
+        "raw_price": "€2,650 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "58 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Nassaukade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/03ef9d3a/nassaukade",
+        "location": null,
+        "raw_price": "€2,950 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "80 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat De Wittenkade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/2bd9f028/de-wittenkade",
+        "location": null,
+        "raw_price": "€2,250 pcm",
+        "interior": "Furnished",
+        "raw_surface": "52 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Osdorpplein 577 K",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/4fc3520d/osdorpplein",
+        "location": null,
+        "raw_price": "€1,830 pcmTransparentMore information",
+        "interior": "Shell",
+        "raw_surface": "74 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Koningin Wilhelminaplein 66",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/c450bf93/koningin-wilhelminaplein",
+        "location": null,
+        "raw_price": "€2,000 pcm",
+        "interior": null,
+        "raw_surface": "90 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Haarlemmerweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f64308fe/haarlemmerweg",
+        "location": null,
+        "raw_price": "€2,560 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "64 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Henri Polaklaan",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/010b6de5/henri-polaklaan",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "87 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Parnassusweg 38 4",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/d4adf830/parnassusweg",
+        "location": null,
+        "raw_price": "€3,250 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "115 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Sneeuwbalstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/ed61d0f8/sneeuwbalstraat",
+        "location": null,
+        "raw_price": "€2,200 pcm",
+        "interior": null,
+        "raw_surface": "78 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Rustenburgerstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/b46de4a4/rustenburgerstraat",
+        "location": null,
+        "raw_price": "€3,000 pcm",
+        "interior": "Furnished",
+        "raw_surface": "80 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Korte Ouderkerkerdijk 5 D",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/dc711f3b/korte-ouderkerkerdijk",
+        "location": null,
+        "raw_price": "€2,350 pcm",
+        "interior": "Furnished",
+        "raw_surface": "52 m²",
+        "raw_rooms": "1 room",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Groen van Prinstererstraat 2 3",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/45d66c21/groen-van-prinstererstraat",
+        "location": null,
+        "raw_price": "€2,350 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "84 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Oranje-Vrijstaatkade 11 A",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/da238ea5/oranje-vrijstaatkade",
+        "location": null,
+        "raw_price": "€2,500 pcm",
+        "interior": null,
+        "raw_surface": "77 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Keizersgracht 380 H",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/f267006e/keizersgracht",
+        "location": null,
+        "raw_price": "€9,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "327 m²",
+        "raw_rooms": "9 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Leidsekade 76 A",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/52c55bfd/leidsekade",
+        "location": null,
+        "raw_price": "€5,750 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "165 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Geldersekade 93 4",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/ebdab61d/geldersekade",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "70 m²",
+        "raw_rooms": "1 room",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Leidsekade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/c2464e52/leidsekade",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "97 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Elandsstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/53796b07/elandsstraat",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "87 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Woestduinstraat 16 L",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/382bdea2/woestduinstraat",
+        "location": null,
+        "raw_price": "€2,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "69 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Roelof Hartplein 7 2",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/3605b347/roelof-hartplein",
+        "location": null,
+        "raw_price": "€3,350 pcm",
+        "interior": null,
+        "raw_surface": "86 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Hoofdweg",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e39a060e/hoofdweg",
+        "location": null,
+        "raw_price": "€2,700 pcmTransparentMore information",
+        "interior": "Upholstered",
+        "raw_surface": "130 m²",
+        "raw_rooms": "5 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Bestevâerstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/1c8ddaf8/bestevaerstraat",
+        "location": null,
+        "raw_price": "€2,100 pcmTransparentMore information",
+        "interior": "Upholstered",
+        "raw_surface": "60 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Rusland",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/9b21b788/rusland",
+        "location": null,
+        "raw_price": "€1,500 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "40 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Frans Halsstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/a7bc848d/frans-halsstraat",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Furnished",
+        "raw_surface": "70 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "House Imstenrade",
+        "url": "https://www.pararius.com/house-for-rent/amsterdam/2a8c34f1/imstenrade",
+        "location": null,
+        "raw_price": "€4,600 pcmTransparentMore information",
+        "interior": "Furnished",
+        "raw_surface": "109 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Woutertje Pietersestraat 40 2",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/33abf731/woutertje-pietersestraat",
+        "location": null,
+        "raw_price": "€2,100 pcm",
+        "interior": null,
+        "raw_surface": "70 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Elandsstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/dfc1285c/elandsstraat",
+        "location": null,
+        "raw_price": "€3,250 pcm",
+        "interior": "Furnished",
+        "raw_surface": "140 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Koninginneweg 154 2",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/87b5e5cb/koninginneweg",
+        "location": null,
+        "raw_price": "€3,250 pcm",
+        "interior": null,
+        "raw_surface": "90 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Wijsmullerstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/bd9b996e/wijsmullerstraat",
+        "location": null,
+        "raw_price": "€4,400 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "125 m²",
+        "raw_rooms": "5 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Derkinderenstraat 186",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/5aeee5e9/derkinderenstraat",
+        "location": null,
+        "raw_price": "€2,600 pcm",
+        "interior": "Upholstered or furnished",
+        "raw_surface": "86 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Bijlmerdreef",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/027ae742/bijlmerdreef",
+        "location": null,
+        "raw_price": "€2,800 pcm",
+        "interior": "Furnished",
+        "raw_surface": "80 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Derde Helmersstraat 7 B",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/a1ac8543/derde-helmersstraat",
+        "location": null,
+        "raw_price": "€4,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "78 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Cabralstraat 14 H",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/e5c5601b/cabralstraat",
+        "location": null,
+        "raw_price": "€2,000 pcm",
+        "interior": null,
+        "raw_surface": "47 m²",
+        "raw_rooms": "2 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Nassaukade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/df02b575/nassaukade",
+        "location": null,
+        "raw_price": "€3,500 pcm",
+        "interior": "Furnished",
+        "raw_surface": "70 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Albert Cuypstraat",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/f4a4dda7/albert-cuypstraat",
+        "location": null,
+        "raw_price": "€3,650 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "50 m²",
+        "raw_rooms": "4 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Dikninge",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/2c950db8/dikninge",
+        "location": null,
+        "raw_price": "€2,750 pcm",
+        "interior": "Furnished",
+        "raw_surface": "76 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    },
+    {
+        "title": "Flat Jacob van Lennepkade",
+        "url": "https://www.pararius.com/apartment-for-rent/amsterdam/dc4c39c7/jacob-van-lennepkade",
+        "location": null,
+        "raw_price": "€2,900 pcm",
+        "interior": "Upholstered",
+        "raw_surface": "73 m²",
+        "raw_rooms": "3 rooms",
+        "scraped_city": "Amsterdam"
+    }
+]
